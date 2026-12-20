@@ -10,8 +10,8 @@ PRODUCTO DE ESTA PÁGINA: CHATBOT PARA WHATSAPP
 - Responde los mensajes del WhatsApp del negocio (plataforma oficial WhatsApp Business de Meta) y también en su página web.
 - Responde SOLO con la lista de precios del negocio (código, producto, precio, stock). Si algo no está en la lista, no lo inventa: lo dice y toma los datos del cliente.
 - Toma pedidos (productos, cantidades, nombre, teléfono, retiro o despacho) y los envía por correo al negocio. No cobra ni procesa pagos, ni descuenta inventario de otros sistemas.
-- Plan WhatsApp Pyme: $24.000 CLP al mes. 1.000 respuestas al mes, WhatsApp + web, lista de hasta 300 productos, pedidos por correo, historial, actualización de la lista 2 veces al mes.
-- Plan WhatsApp + Catálogo: $34.000 CLP al mes. 2.000 respuestas al mes, WhatsApp + web, hasta 3.000 productos, lista conectada a Google Sheets (cambian precio o stock y el bot usa el dato nuevo), cambios ilimitados.
+- Plan WhatsApp Pyme: $16.000 CLP al mes. 1.000 respuestas al mes, WhatsApp + web, lista de hasta 300 productos, pedidos por correo, historial, actualización de la lista 2 veces al mes.
+- Plan WhatsApp + Catálogo: $24.000 CLP al mes. 2.000 respuestas al mes, WhatsApp + web, hasta 3.000 productos, lista conectada a Google Sheets (cambian precio o stock y el bot usa el dato nuevo), cambios ilimitados.
 - Instalación de los planes WhatsApp: pago único de $20.000 CLP (alta en WhatsApp Business, verificación del número y carga de la lista).
 - Requisitos: cuenta comercial de Meta (gratis) y un número para el bot; Chatia guía el proceso. A veces se puede usar el mismo número que ya usan en la app WhatsApp Business; se revisa caso a caso.
 - Cobro de Meta: 1.000 mensajes de atención gratis al mes por número; sobre eso Meta cobra por mensaje directamente en la cuenta del negocio. No inventes montos de Meta.
