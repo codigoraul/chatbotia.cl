@@ -155,6 +155,7 @@ p{margin:0 0 1rem}
 .plan h3{font-size:1.4rem;margin-bottom:6px}
 .plan .price{font-weight:800;font-size:2.8rem;line-height:1;margin:10px 0 4px;letter-spacing:-0.02em}
 .plan .price span{font-size:1rem;font-weight:700;color:#4a4f56;letter-spacing:0}
+.plan .price-setup{font-size:.92rem;font-weight:600;color:#4a4f56;margin:2px 0 6px}
 .plan ul{list-style:none;padding:0;margin:20px 0 26px;flex:1}
 .plan li{display:flex;gap:10px;margin-bottom:10px;font-size:1rem}
 .plan li i{flex-shrink:0;margin-top:4px}
